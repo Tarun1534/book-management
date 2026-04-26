@@ -1,0 +1,23 @@
+# Java build files
+**/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Maven
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+books_management/frontend/node_modules/
+books_management/frontend/dist/
+
+# IDEs
+*.iml
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
